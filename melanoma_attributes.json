@@ -1,0 +1,13 @@
+{
+  "attribute_prompts": {
+    "atypical_pigmentation_network": "Atypical pigment network with irregular mesh, variable line thickness and pigmentation, heterogeneous holes, and abrupt peripheral termination.",
+    "irregular_blotch": "Irregular blotch characterized by asymmetric shape, irregular contours, off-center location, and heterogeneous dark pigmentation.",
+    "irregular_dots": "Irregular dots with heterogeneous size, shape, and color, often located at the lesion periphery or scattered throughout.",
+    "irregular_globules": "Irregular pigmented globules eccentrically distributed at the periphery of a lesion, often associated with raised areas.",
+    "pseudopods": "Pseudopods appearing as peripheral finger-like dark projections with bulbous tips connected to a central pigment network or blotch.",
+    "angulated_lines": "Angulated lines forming geometric zig-zag patterns that may coalesce into polygonal structures.",
+    "negative_pigment_network": "Negative pigment network with lighter lines forming the network grid and darker areas filling the intervening spaces.",
+    "eccentric_structureless_area": "Eccentric structureless area lacking pigment network, dots, or globules, located off-center within the lesion.",
+    "blue_whitish_veil": "Blue-whitish veil consisting of focal confluent blue pigmentation with an overlying white ground-glass haze."
+  }
+}
